@@ -4,7 +4,14 @@
 <title>Ofgem - Press releases</title>
 <link>https://www.ofgem.gov.uk/news-and-insight/press-releases</link>
 <description>Custom RSS feed for Ofgem press releases</description>
-<lastBuildDate>Wed, 02 Dec 2026 03:15:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:57:48 +0000</lastBuildDate>
+<item>
+<title>Energy supplier pays £1.2 million for charging unfair prices to new business customers</title>
+<link>https://www.ofgem.gov.uk/press-release/energy-supplier-pays-ps12-million-charging-unfair-prices-new-business-customers</link>
+<guid isPermaLink='true'>https://www.ofgem.gov.uk/press-release/energy-supplier-pays-ps12-million-charging-unfair-prices-new-business-customers</guid>
+<description>A non-domestic energy supplier will pay £1.2 million following an Ofgem investigation into its deemed rate pricing practices.</description>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Energy price cap to rise by 26% from January 2027</title>
 <link>https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027</link>
@@ -137,12 +144,5 @@
 <guid isPermaLink='true'>https://www.ofgem.gov.uk/press-release/director-resigns-energy-supplier-pays-ps525000-overcharging-customers</guid>
 <description>A non-domestic energy supplier will pay £525,000 and its director has agreed to resign for serious and persistent mismanagement that led to customers being overcharged, Ofgem has confirmed today.</description>
 <pubDate>Fri, 20 Mar 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Ofgem secures £20 million redress payments from National Grid Electricity Transmission after licence failures at Harker 132kV substation</title>
-<link>https://www.ofgem.gov.uk/press-release/ofgem-secures-ps20-million-redress-payments-national-grid-electricity-transmission-after-licence-failures-harker-132kv-substation</link>
-<guid isPermaLink='true'>https://www.ofgem.gov.uk/press-release/ofgem-secures-ps20-million-redress-payments-national-grid-electricity-transmission-after-licence-failures-harker-132kv-substation</guid>
-<description>National Grid Electricity Transmission plc (NGET) has today (Wednesday 11th March 2026) agreed to pay £20 million into Ofgem’s Energy Industry Voluntary Redress Scheme.</description>
-<pubDate>Wed, 11 Mar 2026 12:00:00 +0000</pubDate>
 </item>
 </channel></rss>
