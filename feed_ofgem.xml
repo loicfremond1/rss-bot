@@ -4,7 +4,14 @@
 <title>Ofgem - Press releases</title>
 <link>https://www.ofgem.gov.uk/news-and-insight/press-releases</link>
 <description>Custom RSS feed for Ofgem press releases</description>
-<lastBuildDate>Fri, 04 Dec 2026 08:05:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 21:03:12 +0000</lastBuildDate>
+<item>
+<title>Ofgem gives green light to first wave of long duration electricity storage projects</title>
+<link>https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects</link>
+<guid isPermaLink='true'>https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects</guid>
+<description>Ofgem has today confirmed that 16 long duration electricity storage projects have been approved under its new cap and floor scheme.</description>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Energy supplier pays £1.2 million for charging unfair prices to new business customers</title>
 <link>https://www.ofgem.gov.uk/press-release/energy-supplier-pays-ps12-million-charging-unfair-prices-new-business-customers</link>
@@ -137,12 +144,5 @@
 <guid isPermaLink='true'>https://www.ofgem.gov.uk/press-release/ofgem-announces-biggest-shortlist-bidders-2019-offshore-transmission-assets-three-major-north-sea-windfarms-auction</guid>
 <description>Ofgem has today (Tuesday 24 March) announced it has shortlisted its biggest field of bidders since 2019.</description>
 <pubDate>Tue, 24 Mar 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Director resigns as energy supplier pays £525,000 for overcharging customers</title>
-<link>https://www.ofgem.gov.uk/press-release/director-resigns-energy-supplier-pays-ps525000-overcharging-customers</link>
-<guid isPermaLink='true'>https://www.ofgem.gov.uk/press-release/director-resigns-energy-supplier-pays-ps525000-overcharging-customers</guid>
-<description>A non-domestic energy supplier will pay £525,000 and its director has agreed to resign for serious and persistent mismanagement that led to customers being overcharged, Ofgem has confirmed today.</description>
-<pubDate>Fri, 20 Mar 2026 12:00:00 +0000</pubDate>
 </item>
 </channel></rss>
