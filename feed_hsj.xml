@@ -4,7 +4,14 @@
 <title>HSJ - Latest news</title>
 <link>https://www.hsj.co.uk/latest-news/20683.more?navcode=2238</link>
 <description>Custom RSS feed for HSJ latest news</description>
-<lastBuildDate>Thu, 17 Dec 2026 13:47:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:28:57 +0000</lastBuildDate>
+<item>
+<title>Burnham promises £400m admission avoidance service</title>
+<link>https://www.hsj.co.uk/burnham-promises-400m-admission-avoidance-service/8125157.article</link>
+<guid isPermaLink='true'>https://www.hsj.co.uk/burnham-promises-400m-admission-avoidance-service/8125157.article</guid>
+<description>The government has pledged a £400m service to reduce hospital admissions as a “stepping stone” to a National Care Service, funded by increasing migrants’ health charges.</description>
+<pubDate>Thu, 17 Dec 2026 15:45:00 +0000</pubDate>
+</item>
 <item>
 <title>ICB is warned of ‘business case bias’ over IT expansion</title>
 <link>https://www.hsj.co.uk/technology-and-innovation/icb-is-warned-of-business-case-bias-over-it-expansion/8125101.article</link>
@@ -137,12 +144,5 @@
 <guid isPermaLink='true'>https://www.hsj.co.uk/people-moves/new-hospital-programme-boss-to-leave/8125116.article</guid>
 <description>The head of the New Hospital Programme has announced her departure to work on “another project of national significance”.</description>
 <pubDate>Fri, 11 Dec 2026 11:08:00 +0000</pubDate>
-</item>
-<item>
-<title>Full cost of Palantir contract ‘more than three times’ business case forecast</title>
-<link>https://www.hsj.co.uk/technology-and-innovation/full-cost-of-palantir-contract-more-than-three-times-business-case-forecast/8125108.article</link>
-<guid isPermaLink='true'>https://www.hsj.co.uk/technology-and-innovation/full-cost-of-palantir-contract-more-than-three-times-business-case-forecast/8125108.article</guid>
-<description>NHS England’s contract with Palantir to provide the federated data platform will have cost £570m by the time it ends in 2029, more than three times what was forecast in the approved business case.</description>
-<pubDate>Fri, 11 Dec 2026 08:29:00 +0000</pubDate>
 </item>
 </channel></rss>
